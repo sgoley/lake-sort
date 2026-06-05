@@ -1,0 +1,22 @@
+[project]
+name = "lake-sort"
+version = "0.1.0"
+description = "A headless Python utility for ingesting and partitioning data lake files."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pyarrow>=14.0.0",
+    "pyiceberg[sql-sqlite]>=0.10.0,<0.11.0",
+    "fsspec>=2023.10.0",
+    "s3fs>=2023.10.0",
+    "pydantic>=2.5.0"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=7.0.0",
+]
